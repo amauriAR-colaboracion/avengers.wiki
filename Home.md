@@ -3,4 +3,4 @@
 * Bienvenido a la Wiki de los avenger
 
 ### Instalación
-[Guía de instalación](instalación)
+[Instalación](Instalación de Aplicación)
